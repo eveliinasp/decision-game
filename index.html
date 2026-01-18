@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Creative Decision Game for Designers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>Creative Decision Game 🎨</h1>
+    <p class="subtitle">Test your design decision-making skills</p>
+
+    <div id="question-box">
+      <p id="question"></p>
+
+      <div class="buttons">
+        <button onclick="chooseOption(0)">Option A</button>
+        <button onclick="chooseOption(1)">Option B</button>
+        <button onclick="chooseOption(2)">Option C</button>
+      </div>
+    </div>
+
+    <div id="result-box" class="hidden">
+      <p id="result-text"></p>
+      <button onclick="nextQuestion()">Next Scenario</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
